@@ -120,8 +120,9 @@
             document.getElementById("clock").innerText = time; //Display time in clock span
         }
 
-        currentTime(); //Call currentTime function to display time immediately
-        
+        // currentTime(); //Call currentTime function to display time immediately
+
+        setInterval(currentTime, 1000); //Call currentTime function every second
     </script>
 </body>
 </html>

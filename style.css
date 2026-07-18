@@ -28,7 +28,7 @@ header {
     height: 100px;
 }
 .main-header .logo {
-    width: 100px;
+    width: px;
     height: 100px;
     margin: 0 2em 0 0;
     float: left;
@@ -36,7 +36,7 @@ header {
 
 /* Navigation */
 .main-menu {
-    margin-left: 225px;
+    margin-left: 222px;
     font-weight: 400;
 }
 .main-menu ul li {
@@ -69,6 +69,32 @@ header {
 main h1, main h2 {
     font-family: Arial, Helvetica, sans-serif;
     color: #9ed034;
+}
+
+/* Home */
+#home {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #3a3a3a;
+}
+
+#home main {
+    color: #3a3a3a;
+}
+
+#home main h1,
+#home main h2 {
+    color: #125688;
+}
+
+#home #timeofday {
+    background: linear-gradient(0deg, rgba(251,215,139,1) 0%, rgba(118,213,245,1) 100%);
+    color: #3a3a3a;
+    width: 60%;
+    margin: 1.5em auto;
+    padding: 1em 1.25em;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 8px 18px rgba(58, 58, 58, 0.25);
 }
 
 /* Cliffs Page */
