@@ -86,6 +86,41 @@
 
     <!-- Javascript Code -->
     <script>
+        //create a time data function to display the current time
+        function currentTime() {
+            //Declare variables
+            var d = new Date(); //Get current date
+            var hr = d.getHours(); //Get current hour
+            var min = d.getMinutes(); //Get current minute
+            var sec = d.getSeconds(); //Get current second
+            var ampm; //Declare ampm variable
+
+            //Add 0 to single digits for seconds
+            if (sec < 10) {
+                sec = "0" + sec;
+            }
+
+            // Add 0 to single digits for minutes
+            if (min < 10) {
+                min = "0" + min;
+            }
+
+            //Determine AM or PM
+            if (hr == 12) {
+                ampm = "PM"; //Set to PM
+            } else if (hr > 12) {
+                hr -= 12; //Deduct 12 from hours greater than 12 (military time)
+                ampm = "PM";
+            } else {
+                ampm = "AM";
+            }
+
+            var time = hr + ":" + min + ":" + sec + " " + ampm; //Create time string
+
+            document.getElementById("clock").innerText = time; //Display time in clock span
+        }
+
+        currentTime(); //Call currentTime function to display time immediately
         
     </script>
 </body>
